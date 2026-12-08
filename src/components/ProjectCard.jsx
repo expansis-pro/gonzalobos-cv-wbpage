@@ -71,7 +71,9 @@ const ProjectCard = ({ project }) => {
 
 				{/* Enlaces inferiores */}
 				{(project.liveUrl || project.repoUrl) && (
-					<div className='pt-3 border-t border-stone-200 flex justify-end gap-5 text-xs font-black uppercase tracking-wider'>
+					<div className='pt-3 border-t border-stone-200 flex flex-wrap items-center justify-end gap-5 text-xs font-black uppercase tracking-wider'>
+						{/* Ej.: contraseña de una tienda demo protegida */}
+						{project.liveNote && <span className='mr-auto font-mono font-medium normal-case tracking-normal text-stone-500 select-all'>{project.liveNote}</span>}
 						{project.liveUrl && (
 							<a href={project.liveUrl} target='_blank' rel='noopener noreferrer' className='text-teal-700 hover:text-teal-900 transition-colors'>
 								{t('projects.liveButton')} →

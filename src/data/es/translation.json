@@ -84,6 +84,30 @@
                 "repoUrl": null
             },
             {
+                "id": "demo-shopify",
+                "title": "Tienda Demo Shopify: Pallets & Lotes",
+                "category": "E-commerce (Tienda Demo)",
+                "sector": "Venta Mayorista B2B",
+                "image": "/images/demo-shopify-web.webp",
+                "description": "<strong>Tienda demo</strong> con marca y productos ficticios que muestra la venta de pallets y lotes en Shopify: catálogo con <strong>metacampos</strong> (unidades, estado, precio por unidad), colecciones automáticas y filtros, despacho por zona y peso con retiro en bodega, y tema Horizon personalizado. Implementada con <strong>Shopify CLI y Admin GraphQL API</strong>, con apoyo de IA.",
+                "results": [
+                    "Ficha de pallet a medida: precio por unidad y valor retail de referencia, sin precios tachados engañosos.",
+                    "Script reutilizable que replica catálogo, páginas, menús y envíos en otra tienda.",
+                    "Checkout probado de punta a punta con IVA incluido y pasarela de prueba."
+                ],
+                "tags": [
+                    "Shopify",
+                    "Liquid",
+                    "Admin GraphQL API",
+                    "Shopify CLI",
+                    "Metafields",
+                    "Python"
+                ],
+                "liveUrl": "https://pallets-y-lotes-demo.myshopify.com",
+                "liveNote": "Contraseña: demo2026",
+                "repoUrl": null
+            },
+            {
                 "id": "expansis-pro",
                 "title": "Expansis Pro",
                 "category": "Desarrollo Web, Paid Media & Automatización",
